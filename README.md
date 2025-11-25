@@ -60,9 +60,11 @@ This aligns with our design: **deliberate reasoning for complex tasks**, **fast 
   </tr>
 </thead>
 <tbody>
-  <tr>
-    <td colspan="9" style="background-color: #e0e0e0; text-align:center; font-style:italic; font-weight:bold;">Proprietary Models</td>
+
+  <tr style="background-color: #e0e0e0;">
+    <td colspan="9" align="center"><strong><em>Proprietary Models</em></strong></td>
   </tr>
+
   <tr>
     <td>Gemini-2.0-Pro</td>
     <td>71.3</td>
@@ -108,9 +110,11 @@ This aligns with our design: **deliberate reasoning for complex tasks**, **fast 
     <td>72.0</td>
   </tr>
   
-  <tr>
-    <td colspan="9" style="background-color: #e0e0e0; text-align:center; font-style:italic; font-weight:bold;">Open-source Models</td>
+
+  <tr style="background-color: #e0e0e0;">
+    <td colspan="9" align="center"><strong><em>Open-source Models</em></strong></td>
   </tr>
+
   <tr>
     <td>LLaVA-OneVision-72B</td>
     <td>67.1</td>
